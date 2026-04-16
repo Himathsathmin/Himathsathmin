@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi there 👋, I'm Himath Sathmin
 
-<!--
-**Himathsathmin/Himathsathmin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Undergraduate at SLIIT  
+📊 Aspiring Data Scientist  
+💻 Passionate about Software Development & Data Analysis  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+- 🎓 IT Undergraduate at SLIIT
+- 📊 Interested in **Data Science & Machine Learning**
+- 💻 Skilled in **C#, C++, Java, and Python**
+- 🔧 Building **Web Applications & Data Projects**
+- 🎯 Goal: Become a **Data Scientist / Software Engineer**
+
+---
+
+## 🛠️ Technologies & Tools
+- 💻 Programming: C#, C++, Java, Python
+- 📊 Data Science: Pandas, NumPy (learning)
+- 🗄️ Database: MySQL
+- 🌐 Web: HTML, CSS, JavaScript
+- ⚙️ Tools: Git, IntelliJ IDEA, VS Code
+
+---
+
+## 📂 Projects
+- 📊 Data Analysis Projects (coming soon)
+- 🚗 Driving Learners Web Application  
+- 🏠 Home Automation System  
+- 💻 C# & Java Applications  
+
+---
+
+## 📈 GitHub Stats
+![Himath's GitHub stats](https://github-readme-stats.vercel.app/api?username=Himathsathmin&show_icons=true)
+
+---
+
+## 🔗 Connect with Me
+- 📧 Email: himathsathmin2@gmail.com  
+
+---
+
+⭐ *"Turning data into insights & ideas into code!"*
